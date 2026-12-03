@@ -133,13 +133,6 @@ docker run -d --name subconverter -p 25500:25500 tindy2013/subconverter:latest
 # 转换：/sub?target=clash&url=<你的订阅>
 ```
 
-### 📌 2026-11-27 今日更新
-
-- **测速快报**：5 个节点实测完成，最佳节点 **KC-SG-5**（协议 TUIC v5），延迟 **109ms**，下载 **108.86 Mbps**。
-- 🔧 **延迟测法**：单纯 TCPing 不能反映真实质量，建议测到目标的 TLS 握手耗时与首字节时间（TTFB），更接近实际体验。
-- 🔧 **Docker 代理**：给 dockerd 配代理要写 systemd drop-in（`docker.service.d/proxy.conf`），只在 shell 里 export 对守护进程无效。
-- 🎁 **多端共享**：年付套餐支持 10 台设备，团队 / 家庭场景可平摊成本。
-
 ### 📌 2026-11-28 今日更新
 
 - **测速快报**：5 个节点实测完成，最佳节点 **KC-HK-1**（协议 SS-2022），延迟 **42ms**，下载 **50.44 Mbps**。
@@ -182,7 +175,15 @@ docker run -d --name subconverter -p 25500:25500 tindy2013/subconverter:latest
 - 🔧 **Docker 代理**：给 dockerd 配代理要写 systemd drop-in（`docker.service.d/proxy.conf`），只在 shell 里 export 对守护进程无效。
 - 🎁 **新人试用**：通过专属通道注册即可领取试用额度，加入技术交流群另有额外优惠。
 
+### 📌 2026-12-04 今日更新
+
+- **测速快报**：5 个节点实测完成，最佳节点 **KC-US-1**（协议 Hysteria 2），延迟 **70ms**，下载 **85.95 Mbps**。
+- 🔧 **Docker 代理**：给 dockerd 配代理要写 systemd drop-in（`docker.service.d/proxy.conf`），只在 shell 里 export 对守护进程无效。
+- 🔧 **多端管理**：多设备共用一个订阅时，建议在面板按设备分组，便于排查是哪台设备在跑满流量。
+- 🎁 **成本对照**：月付 ¥18 起、年付折算每月更低，适合先做链路测试再决定是否长期使用。
+
 ## 📅 第五部分：维护日志与版本迭代记录
+2026-12-04：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-US-1 / Hysteria 2 / 70ms）；同步校对客户端配置与分流规则要点。
 2026-12-03：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-SG-5 / SS-2022 / 42ms）；同步校对客户端配置与分流规则要点。
 2026-12-02：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-SG-2 / VLESS Reality / 76ms）；同步校对客户端配置与分流规则要点。
 2026-12-01：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-SG-1 / SS-2022 / 58ms）；同步校对客户端配置与分流规则要点。
