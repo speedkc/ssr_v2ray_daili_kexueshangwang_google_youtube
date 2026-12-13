@@ -1,6 +1,6 @@
 node_name,protocol,latency,download,upload,packet_loss
-KC-SG-1,Hysteria 2,52,135.62,23.9,0.28
-KC-US-1,TUIC v5,63,104.76,50.7,1.0
-KC-JP-1,TUIC v5,114,95.92,25.42,0.37
-KC-HK-3,Hysteria 2,141,69.31,34.04,0.76
-KC-JP-2,TUIC v5,154,150.96,48.48,0.52
+KC-US-1,TUIC v5,49,83.31,60.47,0.76
+KC-SG-2,SS-2022,54,59.23,39.92,0.54
+KC-JP-1,Hysteria 2,111,71.52,27.28,0.18
+KC-JP-2,VLESS Reality,119,123.18,17.67,0.49
+KC-TW-1,VLESS Reality,157,53.94,39.69,0.38
