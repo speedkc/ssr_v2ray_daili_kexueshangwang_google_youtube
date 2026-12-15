@@ -1,6 +1,6 @@
 node_name,protocol,latency,download,upload,packet_loss
-KC-HK-1,SS-2022,67,147.18,43.08,0.15
-KC-SG-5,VLESS Reality,106,71.0,23.78,0.77
-KC-SG-2,SS-2022,126,128.57,60.0,0.72
-KC-HK-3,VLESS Reality,144,69.8,44.76,0.08
-KC-HK-2,Hysteria 2,166,114.68,23.49,0.47
+KC-TW-1,SS-2022,61,80.49,48.04,0.88
+KC-HK-2,Hysteria 2,78,77.45,53.14,0.96
+KC-HK-3,Hysteria 2,78,131.21,38.24,0.84
+KC-JP-2,VLESS Reality,117,62.02,17.15,0.5
+KC-US-1,Hysteria 2,140,118.41,25.89,0.1
