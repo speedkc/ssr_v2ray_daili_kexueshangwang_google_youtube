@@ -133,13 +133,6 @@ docker run -d --name subconverter -p 25500:25500 tindy2013/subconverter:latest
 # 转换：/sub?target=clash&url=<你的订阅>
 ```
 
-### 📌 2026-12-24 今日更新
-
-- **测速快报**：5 个节点实测完成，最佳节点 **KC-US-1**（协议 Hysteria 2），延迟 **54ms**，下载 **97.09 Mbps**。
-- 🔧 **Docker 代理**：给 dockerd 配代理要写 systemd drop-in（`docker.service.d/proxy.conf`），只在 shell 里 export 对守护进程无效。
-- 🔧 **协议选型**：追求抗探测选 VLESS Reality（免证书依赖、握手可伪装）；高丢包线路优先 Hysteria 2 / TUIC，基于 QUIC 对弱网更友好。
-- 🎁 **成本对照**：月付 ¥18 起、年付折算每月更低，适合先做链路测试再决定是否长期使用。
-
 ### 📌 2026-12-25 今日更新
 
 - **测速快报**：5 个节点实测完成，最佳节点 **KC-JP-1**（协议 Hysteria 2），延迟 **45ms**，下载 **94.19 Mbps**。
@@ -182,7 +175,15 @@ docker run -d --name subconverter -p 25500:25500 tindy2013/subconverter:latest
 - 🔧 **延迟测法**：单纯 TCPing 不能反映真实质量，建议测到目标的 TLS 握手耗时与首字节时间（TTFB），更接近实际体验。
 - 🎁 **多端共享**：年付套餐支持 10 台设备，团队 / 家庭场景可平摊成本。
 
+### 📌 2026-12-31 今日更新
+
+- **测速快报**：5 个节点实测完成，最佳节点 **KC-SG-5**（协议 Hysteria 2），延迟 **66ms**，下载 **62.63 Mbps**。
+- 🔧 **系统代理区别**：Windows 上 WinINET（浏览器）与 WinHTTP（部分服务）是两套设置，命令行拉取失败时用 `netsh winhttp set proxy` 补上。
+- 🔧 **代理自检**：`curl -x http://127.0.0.1:7890 -sS -o /dev/null -w '%{http_code}' https://www.gstatic.com/generate_204`，返回 204 才算真的通了。
+- 🎁 **新人试用**：通过专属通道注册即可领取试用额度，加入技术交流群另有额外优惠。
+
 ## 📅 第五部分：维护日志与版本迭代记录
+2026-12-31：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-SG-5 / Hysteria 2 / 66ms）；同步校对客户端配置与分流规则要点。
 2026-12-30：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-SG-1 / Hysteria 2 / 69ms）；同步校对客户端配置与分流规则要点。
 2026-12-29：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-SG-2 / Hysteria 2 / 64ms）；同步校对客户端配置与分流规则要点。
 2026-12-28：例行节点与协议巡检完成，更新当日测速数据（最佳 KC-SG-5 / TUIC v5 / 65ms）；同步校对客户端配置与分流规则要点。
